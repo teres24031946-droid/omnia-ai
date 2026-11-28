@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omnia AI - Compartir archivos</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5fa;
+  margin: 0;
+  padding: 20px;
+  color: #202b3c;
+}
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 15px #0001;
+}
+h1 { color: #3156a3; }
+.upload {
+  display: block;
+  padding: 25px;
+  border: 2px dashed #6688c9;
+  border-radius: 15px;
+  margin: 25px 0;
+}
+button {
+  background: #3156a3;
+  color: white;
+  padding: 14px 25px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 17px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>☁️ Omnia AI</h1>
+<h2>Comparte tus archivos</h2>
+<p>Sube y comparte fotos, vídeos y documentos.</p>
+
+<div class="upload">
+<input type="file" id="archivo" multiple>
+</div>
+
+<button onclick="mostrar()">Seleccionar archivos</button>
+<p id="resultado"></p>
+</main>
+
+<script>
+function mostrar() {
+ const archivos = document.getElementById("archivo").files;
+ document.getElementById("resultado").textContent =
+ archivos.length ? archivos.length + " archivo(s) seleccionado(s)" :
+ "Selecciona primero tus archivos.";
+}
+</script>
+</body>
+</html>
